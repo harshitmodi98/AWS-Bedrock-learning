@@ -1,0 +1,7 @@
+Embedding cost is proportional to model size and token count. Smaller embedding models dramatically reduce cost and improve speed.
+⁠Hierarchical chunking (sections → paragraphs) :- Preserves high-level and low-level structure during retrieval.
+⁠Guardrails input filtering:- Guardrails can block or redact sensitive user input before it reaches the model.
+⁠Guardrails Output Constraints:- Guardrails can enforce structured output rules such as allowed lengths and formats.
+⁠Batch Transform with parallelism:- Batch Transform supports parallel execution to maximize GPU utilization.
+⁠Model IDs (versioned endpoints): Bedrock exposes unique model versions, enabling safe migration and testing.
+⁠Bring your own container (BYOC): - BYOC lets you define custom training environments with your own dependencies.
